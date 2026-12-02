@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Special Notes</string>
+    <string name="enter_description_here">Enter Description Here !</string>
+    <string name="enter_title_here">Enter Title Here !</string>
+    <string name="update">Update !</string>
+    <string name="todo">TODO</string>
+    <string name="add">Add !</string>
+    <string name="both">Both !</string>
+    <string name="title">Title !</string>
+    <string name="description">Description !</string>
+</resources>
